@@ -120,23 +120,17 @@ export default function WorkflowSection() {
   };
   
   return (
-    <section className="relative py-20 px-6 overflow-hidden min-h-screen">
+    <section className="relative py-20 px-6 overflow-hidden min-h-screenrelative overflow-hidden min-h-screen w-full flex items-center justify-center bg-gray-800">
       {/* Galaxy Background */}
-      <div className="absolute inset-0 w-full h-full">
-        <Galaxy 
-          mouseRepulsion={true}
+      <div className="absolute inset-0 ">
+          <Galaxy 
+                  mouseRepulsion={true}
           mouseInteraction={true}
-          density={1.2}
-          glowIntensity={0.4}
-          saturation={0.7}
-          hueShift={220}
-          speed={0.8}
-          twinkleIntensity={0.4}
-          rotationSpeed={0.05}
-          repulsionStrength={1.5}
-          transparent={true}
-          autoCenterRepulsion={0}
-        />
+          density={1.5}
+          glowIntensity={0.5}
+          saturation={0.8}
+          hueShift={240}
+              />
       </div>
       
       {/* Gradient Overlay for better text readability */}

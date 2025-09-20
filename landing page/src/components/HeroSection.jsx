@@ -1,6 +1,7 @@
 import React from "react";
 import Orb from "./Orb";
 import SplitText from "./SplitText";
+import Galaxy from "./Galaxy";
 
 const HeroSection = () => {
   const handleAnimationComplete = () => {
@@ -25,9 +26,19 @@ const HeroSection = () => {
     
     <section className="relative overflow-hidden min-h-screen w-full flex items-center justify-center bg-gray-800 ">
       {/* Your Orb Component - Fullscreen */}
-      <div className="absolute inset-0 z-0 ">
-        <Orb hoverIntensity={2.0} rotateOnHover={true} hue={260} forceHoverState={false} />
+      <div className="absolute inset-0 z-1 ">
+           <Galaxy 
+                  mouseRepulsion={true}
+          mouseInteraction={true}
+          density={1.5}
+          glowIntensity={0.5}
+          saturation={0.8}
+          hueShift={240}
+              />
+               {/* <div className="absolute inset-0 z-0 w-30 h-10"><Orb hoverIntensity={2.0} rotateOnHover={true} hue={260} forceHoverState={false} /></div> */}
+           
       </div>
+      
 
       {/* Hero Content */}
       <div className="relative z-10 text-white text-center max-w-4xl px-6">
